@@ -1,0 +1,310 @@
+/* =========================
+   GLOBAL
+========================= */
+
+
+body {
+  font-family: "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+}
+
+/* =========================
+   NAVBAR (TOP LAYER)
+========================= */
+/* =========================
+   NAVBAR DROPDOWN / HOVER EFFECT
+========================= */
+/* =========================
+   NAVBAR BASE
+========================= */
+
+.navbar {
+  position: relative;
+  z-index: 10000;
+  overflow: visible !important;
+
+  background: linear-gradient(120deg, #c9f7ff, #fbfdff); /* main navbar gradient */
+  padding: 14px 32px;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Brand / Logo */
+.navbar-brand,
+.navbar span.fw-bold {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  color: #0f172a;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* Logo image 
+.navbar img {
+  height: 38px;
+  width: auto;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}*/
+
+.navbar img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* =========================
+   NAV ITEMS
+========================= */
+
+.navbar-nav {
+  display: flex;
+  gap: 18px;
+  list-style: none;
+}
+
+.navbar-nav .nav-item {
+  position: relative;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect: black background with scale */
+.navbar-nav .nav-item:hover {
+  background-color: #000; /* only on hover */
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Nav-link color on hover */
+.navbar-nav .nav-item .nav-link {
+  display: block;
+  padding: 8px 14px;
+  color: #1f2937;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  border-radius: 6px;
+}
+
+.navbar-nav .nav-item:hover .nav-link {
+  color: #fff;
+}
+
+/* =========================
+   DROPDOWN MENU
+========================= */
+
+.navbar-nav .dropdown {
+  position: relative;
+}
+
+.navbar-nav .dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 220px;
+  background: #1f2937; /* dark background for dropdown */
+  border-radius: 12px;
+  padding: 8px 0;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+  z-index: 5000;
+}
+
+.navbar-nav .dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Dropdown items */
+.navbar-nav .dropdown-menu .dropdown-item {
+  padding: 10px 18px;
+  font-size: 14px;
+  color: #fff; /* white text by default */
+  border-radius: 6px;
+  transition: all 0.25s ease;
+}
+
+.navbar-nav .dropdown-menu .dropdown-item:hover {
+  background-color: #000; /* black on hover */
+  color: #fff;
+  transform: translateX(3px);
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.navbar .btn-danger {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  border: none;
+  border-radius: 20px;
+  padding: 8px 20px;
+  font-size: 14px;
+  box-shadow: 0 8px 20px rgba(220,38,38,0.3);
+  transition: all 0.3s ease;
+}
+
+.navbar .btn-danger:hover {
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
+  transform: translateY(-1px);
+}
+
+/* =========================
+   CUSTOM HOVER DROPDOWN
+========================= */
+
+.hover-dropdown {
+  position: relative;
+}
+
+.hover-dropdown .custom-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 240px;
+  background: white; /* dark background */
+  padding: 8px 0;
+  border-radius: 14px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  display: none;
+  z-index: 11000;
+}
+
+.hover-dropdown:hover .custom-dropdown {
+  display: block;
+}
+
+.custom-dropdown li {
+  list-style: none;
+  padding: 10px 18px;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  color: black; /* white text */
+  transition: all 0.25s ease;
+}
+
+.custom-dropdown li:hover {
+  background-color: #000; /* black hover */
+  color: #000;
+  transform: translateX(3px);
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section {
+  background: linear-gradient(120deg, #c9fff0, #e0f2ff);
+  position: relative;
+  overflow: visible;
+}
+
+/* Hero text */
+.hero-title {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.highlight {
+  color: #2563eb;
+}
+
+/* Floating cards */
+.floating-card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  max-width: 200px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.floating-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.floating-card.right {
+  margin-left: auto;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 12px 20px;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .floating-card {
+    display: none;
+  }
+
+  .navbar-nav {
+    gap: 10px !important;
+  }
+}
+.hover-dropdown {
+  position: relative;
+  cursor: pointer;
+}
+
+.custom-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  list-style: none;
+  padding: 8px 0;
+  min-width: 220px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  display: none;
+  z-index: 1000;
+}
+
+.hover-dropdown:hover .custom-dropdown {
+  display: block;
+}
+
+.custom-dropdown > li {
+  padding: 8px 14px;
+  cursor: pointer;
+  position: relative;
+}
+
+.custom-dropdown > li:hover {
+  background-color: #f1f5f9;
+}
+
+/* PROJECT DROPDOWN */
+.project-dropdown {
+  list-style: none;
+  margin-top: 6px;
+  padding-left: 12px;
+  border-left: 2px solid #dc3545;
+}
+
+.project-dropdown li {
+  padding: 6px 0;
+  font-size: 14px;
+  color: #374151;
+}
+
+.project-dropdown li:hover {
+  color: #dc3545;
+}

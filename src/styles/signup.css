@@ -1,0 +1,346 @@
+/* =========================
+   SIGNUP PAGE BACKGROUND
+========================= */
+
+.signup-page {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background:
+    radial-gradient(
+      800px circle at 12% 12%,
+      rgba(37, 99, 235, 0.18),
+      transparent 60%
+    ),
+    radial-gradient(
+      700px circle at 88% 18%,
+      rgba(239, 68, 68, 0.18),
+      transparent 55%
+    ),
+    radial-gradient(
+      900px circle at 50% 88%,
+      rgba(16, 185, 129, 0.18),
+      transparent 60%
+    ),
+    linear-gradient(
+      135deg,
+      #f8fafc,
+      #eef2ff
+    );
+}
+
+/* Floating glow */
+.signup-page::before,
+.signup-page::after {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.6;
+  animation: glowFloat 18s ease-in-out infinite;
+}
+
+.signup-page::before {
+  background: #2563eb;
+  top: -120px;
+  left: -120px;
+}
+
+.signup-page::after {
+  background: #10b981;
+  bottom: -120px;
+  right: -120px;
+  animation-delay: 6s;
+}
+
+/* =========================
+   DARK MODE BACKGROUND
+========================= */
+
+.dark .signup-page {
+  background:
+    radial-gradient(
+      700px circle at 10% 15%,
+      rgba(59, 130, 246, 0.25),
+      transparent 60%
+    ),
+    radial-gradient(
+      800px circle at 85% 20%,
+      rgba(239, 68, 68, 0.25),
+      transparent 55%
+    ),
+    radial-gradient(
+      900px circle at 50% 85%,
+      rgba(16, 185, 129, 0.25),
+      transparent 60%
+    ),
+    linear-gradient(
+      135deg,
+      #020617,
+      #020617
+    );
+}
+
+/* =========================
+   3D GLASS CARD
+========================= */
+
+.signup-container {
+  width: 100%;
+  max-width: 440px;
+  padding: 38px 34px;
+  border-radius: 22px;
+
+  position: relative;
+  transform-style: preserve-3d;
+  perspective: 1200px;
+
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  border: 1px solid rgba(255, 255, 255, 0.45);
+
+  box-shadow:
+    0 40px 90px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+
+  transition:
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.6s ease;
+}
+
+.signup-container:hover {
+  transform:
+    translateY(-12px)
+    rotateX(6deg)
+    rotateY(-6deg);
+
+  box-shadow:
+    0 65px 130px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+/* Light reflection */
+.signup-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.55) 0%,
+    rgba(255, 255, 255, 0.18) 30%,
+    rgba(255, 255, 255, 0.05) 55%,
+    transparent 70%
+  );
+
+  pointer-events: none;
+}
+
+/* Edge glow */
+.signup-container::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.35),
+    rgba(255, 255, 255, 0.05),
+    rgba(0, 0, 0, 0.15)
+  );
+
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+/* =========================
+   TEXT
+========================= */
+
+.signup-container h2 {
+  font-weight: 800;
+  color: #0f172a;
+  text-align: center;
+  margin-bottom: 26px;
+}
+
+.dark .signup-container h2 {
+  color: #e5e7eb;
+}
+
+/* =========================
+   FORM
+========================= */
+
+.signup-step label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.dark .signup-step label {
+  color: #cbd5f5;
+}
+
+.signup-step input {
+  width: 100%;
+  border-radius: 12px;
+  padding: 12px 14px;
+
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+
+  color: #0f172a;
+}
+
+.dark .signup-step input {
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #e5e7eb;
+}
+
+.signup-step input::placeholder {
+  color: #6b7280;
+}
+
+.dark .signup-step input::placeholder {
+  color: #94a3b8;
+}
+
+.signup-step input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: none;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.next-btn,
+.create-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px;
+  border-radius: 999px;
+
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  border: none;
+  color: white;
+  font-weight: 600;
+
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.35);
+  transition: all 0.25s ease;
+}
+
+.next-btn:hover,
+.create-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 45px rgba(37, 99, 235, 0.5);
+}
+
+.cancel-btn {
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 999px;
+
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  border: none;
+  color: white;
+  font-weight: 600;
+
+  box-shadow: 0 12px 30px rgba(220, 38, 38, 0.35);
+}
+
+.cancel-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 45px rgba(220, 38, 38, 0.5);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 480px) {
+  .signup-container {
+    padding: 28px 22px;
+  }
+}
+/* =========================
+   ANIMATION FOR SIGNUP PAGE
+========================= */
+
+/* Fade in the page */
+.signup-page {
+  opacity: 0;
+  animation: pageFade 0.9s cubic-bezier(.22,.61,.36,1) forwards;
+}
+
+/* Fade + rise for card */
+.signup-container {
+  opacity: 0;
+  transform: translateY(40px) scale(0.96) perspective(1000px) rotateX(6deg);
+  animation: cardRise 0.85s cubic-bezier(.22,.61,.36,1) forwards;
+}
+
+/* Staggered animations for elements inside card */
+.signup-container h2,
+.signup-step label,
+.signup-step input,
+.next-btn,
+.create-btn,
+.cancel-btn {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: elementRise 0.7s cubic-bezier(.22,.61,.36,1) forwards;
+}
+
+/* Assign delays to stagger elements */
+.signup-container h2 { animation-delay: 0.1s; }
+.signup-step label:nth-of-type(1) { animation-delay: 0.25s; }
+.signup-step input:nth-of-type(1) { animation-delay: 0.30s; }
+.signup-step label:nth-of-type(2) { animation-delay: 0.40s; }
+.signup-step input:nth-of-type(2) { animation-delay: 0.45s; }
+.next-btn { animation-delay: 0.55s; }
+.create-btn { animation-delay: 0.60s; }
+.cancel-btn { animation-delay: 0.65s; }
+
+/* =========================
+   KEYFRAMES
+========================= */
+
+@keyframes pageFade {
+  from { opacity: 0; filter: blur(6px); }
+  to { opacity: 1; filter: blur(0); }
+}
+
+@keyframes cardRise {
+  to { opacity: 1; transform: translateY(0) scale(1) rotateX(0); }
+}
+
+@keyframes elementRise {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* =========================
+   REDUCED MOTION
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

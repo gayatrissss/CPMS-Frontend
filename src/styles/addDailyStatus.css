@@ -1,0 +1,369 @@
+/* ==========================================================
+   DAILY STATUS - MODERN JIRA STYLE
+========================================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+.jira-page {
+  min-height: 100vh;
+  padding: 32px;
+  background: linear-gradient(180deg, #f7f9fc 0%, #eef3f9 100%);
+}
+
+.jira-container {
+  max-width: 1600px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 28px;
+  align-items: start;
+}
+
+/* ==========================================================
+   LEFT CONTENT
+========================================================== */
+
+.jira-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.jira-header {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.06);
+  border: 1px solid #edf1f7;
+}
+
+.jira-header h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  color: #172b4d;
+}
+
+.jira-header p {
+  margin-top: 10px;
+  color: #64748b;
+  font-size: 15px;
+}
+
+/* ==========================================================
+   FORM CARD
+========================================================== */
+
+.jira-form-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 32px;
+  border: 1px solid #edf1f7;
+  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.06);
+}
+
+/* ==========================================================
+   FORM
+========================================================== */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #172b4d;
+  margin-bottom: 8px;
+}
+
+/* ==========================================================
+   INPUTS
+========================================================== */
+
+.form-group select,
+.form-group input:not([type="file"]),
+.form-group textarea {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 14px;
+  border-radius: 10px;
+  border: 2px solid #dfe3eb;
+  background: #ffffff;
+  transition: all 0.25s ease;
+}
+
+.form-group select:hover,
+.form-group input:not([type="file"]):hover,
+.form-group textarea:hover {
+  border-color: #90caf9;
+}
+
+.form-group select:focus,
+.form-group input:not([type="file"]):focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #0052cc;
+  box-shadow: 0 0 0 4px rgba(0, 82, 204, 0.12);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 190px;
+  line-height: 1.6;
+}
+
+/* ==========================================================
+   FILE INPUT
+========================================================== */
+
+.form-group input[type="file"] {
+  width: 100%;
+  border: 2px dashed #c7d2fe;
+  border-radius: 12px;
+  background: #f8fbff;
+  padding: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-group input[type="file"]:hover {
+  border-color: #0052cc;
+  background: #eef5ff;
+}
+
+.form-group input[type="file"]::file-selector-button {
+  background: #0052cc;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-right: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.form-group input[type="file"]::file-selector-button:hover {
+  background: #003e99;
+}
+
+.selected-file {
+  margin-top: 10px;
+  background: #eef6ff;
+  border: 1px solid #d6e8ff;
+  color: #0052cc;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  word-break: break-all;
+}
+
+/* ==========================================================
+   FORM ROW
+========================================================== */
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+/* ==========================================================
+   ACTION BUTTONS
+========================================================== */
+
+.jira-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.employee-cancel-btn,
+.employee-save-btn {
+  border: none;
+  border-radius: 10px;
+  padding: 13px 28px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.employee-cancel-btn {
+  background: #3f3f46;
+  color: white;
+}
+
+.employee-cancel-btn:hover {
+  background: #1f2937;
+  transform: translateY(-2px);
+}
+
+.employee-save-btn {
+  background: linear-gradient(90deg, #0052cc, #0065ff);
+  color: white;
+}
+
+.employee-save-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 82, 204, 0.25);
+}
+
+/* ==========================================================
+   SIDEBAR
+========================================================== */
+
+.jira-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  position: sticky;
+  top: 25px;
+}
+
+.sidebar-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 24px;
+  border: 1px solid #edf1f7;
+  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.06);
+}
+
+.sidebar-card h3 {
+  margin: 0 0 18px;
+  color: #172b4d;
+  font-size: 18px;
+}
+
+.sidebar-card p {
+  margin: 12px 0;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.sidebar-card strong {
+  color: #172b4d;
+}
+
+.sidebar-card ul {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.sidebar-card li {
+  margin-bottom: 12px;
+  color: #475569;
+  line-height: 1.5;
+}
+
+/* ==========================================================
+   SCROLLBAR
+========================================================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c9d3df;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9aa8b8;
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width:1200px) {
+
+  .jira-container {
+    grid-template-columns: 1fr;
+  }
+
+  .jira-sidebar {
+    position: static;
+    order: -1;
+  }
+
+}
+
+@media (max-width:768px) {
+
+  .jira-page {
+    padding: 16px;
+  }
+
+  .jira-header {
+    padding: 22px;
+  }
+
+  .jira-form-card {
+    padding: 22px;
+  }
+
+  .jira-header h1 {
+    font-size: 26px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .jira-actions {
+    flex-direction: column-reverse;
+  }
+
+  .employee-save-btn,
+  .employee-cancel-btn {
+    width: 100%;
+  }
+
+}
+
+@media (max-width:480px) {
+
+  .jira-page {
+    padding: 12px;
+  }
+
+  .jira-header h1 {
+    font-size: 22px;
+  }
+
+  .jira-header p {
+    font-size: 13px;
+  }
+
+  .sidebar-card,
+  .jira-form-card,
+  .jira-header {
+    border-radius: 14px;
+  }
+
+}
+.employee-save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.input-error {
+  border: 1px solid red;
+}
+.required {
+  color: red;
+  font-weight: 600;
+}

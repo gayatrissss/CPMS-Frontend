@@ -1,0 +1,56 @@
+:root {
+  --font-base: 20px;
+  --font-h1: 2.2rem;
+  --font-h2: 1.8rem;
+  --font-h3: 1.5rem;
+  --font-h4: 1.3rem;
+  --font-h5: 1.1rem;
+  --font-h6: 1rem;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', Arial, 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: var(--font-base);
+  line-height: 1.6; /* add line height for readability */
+  color: #111827; /* default text color */
+}
+
+/* Headings */
+h1 { font-size: var(--font-h1); font-weight: 700; margin: 1rem 0; }
+h2 { font-size: var(--font-h2); font-weight: 700; margin: 0.9rem 0; }
+h3 { font-size: var(--font-h3); font-weight: 600; margin: 0.8rem 0; }
+h4 { font-size: var(--font-h4); font-weight: 600; margin: 0.7rem 0; }
+h5 { font-size: var(--font-h5); font-weight: 500; margin: 0.5rem 0; }
+h6 { font-size: var(--font-h6); font-weight: 500; margin: 0.4rem 0; }
+
+/* Links, buttons, inputs inherit font size */
+a, button, input, select, textarea, table, th, td {
+  font-family: inherit;
+  font-size: inherit;
+}
+/* LIGHT THEME (default) */
+:root {
+  --modal-bg: #ffffff;
+  --modal-text: #1a1a1a;
+  --modal-subtext: #555;
+  --input-bg: #ffffff;
+  --input-text: #000000;
+  --input-border: #ddd;
+  --table-header-bg: #f2f2f2;
+}
+
+/* DARK THEME */
+body.dark {
+  --modal-bg: #1e1e1e;
+  --modal-text: #f5f5f5;
+  --modal-subtext: #bbb;
+  --input-bg: #2c2c2c;
+  --input-text: #ffffff;
+  --input-border: #444;
+  --table-header-bg: #2a2a2a;
+}

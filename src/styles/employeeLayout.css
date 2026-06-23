@@ -1,0 +1,188 @@
+
+
+.employee-content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  background: white;
+}
+.employee-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+/* RIGHT SIDE */
+.employee-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* TOPBAR */
+.employee-topbar {
+  height: 70px;
+  background: white;
+  padding: 0 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid #eee;
+
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+
+/* SEARCH */
+.employee-search-wrapper {
+  position: relative;
+  width: 350px;
+}
+
+.employee-search-wrapper input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 14px;
+}
+
+/* DROPDOWN */
+.employee-search-dropdown {
+  position: absolute;
+  top: 48px;
+  left: 0;
+
+  width: 100%;
+  max-height: 350px;
+  overflow-y: auto;
+
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+  padding: 10px;
+  z-index: 999;
+}
+
+.employee-search-dropdown h4 {
+  margin: 10px 0 6px;
+  font-size: 13px;
+  color: #666;
+}
+
+/* ITEM */
+.employee-search-item {
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.employee-search-item:hover {
+  background: #f3f4f6;
+}
+
+/* RIGHT ACTIONS */
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+}
+
+/* PROFILE */
+.profile-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+
+  background: #4e54c8;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  overflow: hidden;
+  font-weight: bold;
+}
+
+.profile-avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* PROFILE DROPDOWN */
+.profile-dropdown {
+  position: absolute;
+  top: 55px;
+  right: 60px;
+
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+  min-width: 200px;
+  padding: 10px;
+
+  z-index: 999;
+}
+
+.profile-dropdown button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  text-align: left;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.profile-dropdown button:hover {
+  background: #f3f4f6;
+}
+
+/* HOME BUTTON */
+.home-btn {
+  border: none;
+  background: #4e54c8;
+  color: white;
+
+  padding: 10px 16px;
+  border-radius: 10px;
+
+  cursor: pointer;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  .employee-topbar {
+    flex-direction: column;
+    height: auto;
+    gap: 10px;
+    padding: 15px;
+  }
+
+  .employee-search-wrapper {
+    width: 100%;
+  }
+
+  .top-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .employee-content {
+    padding: 15px;
+  }
+}

@@ -1,0 +1,374 @@
+/* =========================
+   ADMIN LOGIN WRAPPER
+========================= */
+
+.admin-login-wrapper {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Premium layered gradients */
+  background:
+    radial-gradient(
+      800px circle at 10% 10%,
+      rgba(37, 99, 235, 0.18),
+      transparent 60%
+    ),
+    radial-gradient(
+      700px circle at 90% 20%,
+      rgba(239, 68, 68, 0.18),
+      transparent 55%
+    ),
+    radial-gradient(
+      900px circle at 50% 90%,
+      rgba(16, 185, 129, 0.18),
+      transparent 60%
+    ),
+    linear-gradient(
+      135deg,
+      #f8fafc,
+      #eef2ff
+    );
+}
+
+/* Animated floating glow */
+.admin-login-wrapper::before,
+.admin-login-wrapper::after {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.6;
+  animation: glowFloat 18s ease-in-out infinite;
+}
+
+.admin-login-wrapper::before {
+  background: #2563eb;
+  top: -120px;
+  left: -120px;
+}
+
+.admin-login-wrapper::after {
+  background: #ef4444;
+  bottom: -120px;
+  right: -120px;
+  animation-delay: 6s;
+}
+
+/* =========================
+   DARK MODE BACKGROUND
+========================= */
+
+.dark .admin-login-wrapper {
+  background:
+    radial-gradient(
+      700px circle at 10% 15%,
+      rgba(59, 130, 246, 0.25),
+      transparent 60%
+    ),
+    radial-gradient(
+      800px circle at 85% 20%,
+      rgba(239, 68, 68, 0.25),
+      transparent 55%
+    ),
+    radial-gradient(
+      900px circle at 50% 85%,
+      rgba(16, 185, 129, 0.25),
+      transparent 60%
+    ),
+    linear-gradient(
+      135deg,
+      #020617,
+      #020617
+    );
+}
+
+/* =========================
+   BACKGROUND ANIMATION
+========================= */
+
+@keyframes glowFloat {
+  0% {
+    transform: translateY(0) translateX(0);
+  }
+  50% {
+    transform: translateY(60px) translateX(40px);
+  }
+  100% {
+    transform: translateY(0) translateX(0);
+  }
+}
+
+/* =========================
+   LOGIN GLASS CARD (3D)
+========================= */
+
+.admin-login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 36px 32px;
+  border-radius: 22px;
+
+  position: relative;
+  transform-style: preserve-3d;
+  perspective: 1200px;
+
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow:
+    0 40px 90px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+
+  /* =========================
+     PAGE LOAD ANIMATION – SLOW SLIDE FROM TOP
+  ========================= */
+  opacity: 0;
+  transform: translateY(-80px) scale(0.95) rotateX(-5deg);
+  animation: adminCardFadeIn 2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: 0.4s; /* card delay */
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s ease;
+}
+
+/* 3D hover lift */
+.admin-login-card:hover {
+  transform:
+    translateY(-12px)
+    rotateX(6deg)
+    rotateY(-6deg);
+  box-shadow:
+    0 65px 130px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+/* Light reflection */
+.admin-login-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.55) 0%,
+    rgba(255, 255, 255, 0.18) 30%,
+    rgba(255, 255, 255, 0.05) 55%,
+    transparent 70%
+  );
+
+  pointer-events: none;
+}
+
+/* Edge glow */
+.admin-login-card::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.35),
+    rgba(255, 255, 255, 0.05),
+    rgba(0, 0, 0, 0.15)
+  );
+
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+/* =========================
+   TEXT
+========================= */
+
+.admin-login-card h3 {
+  font-weight: 800;
+  color: #0f172a;
+  text-align: center;
+  margin-bottom: 24px;
+
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: fadeInUp 0.8s ease forwards;
+  animation-delay: 1s; /* after card appears */
+}
+
+.dark .admin-login-card h3 {
+  color: #e5e7eb;
+}
+
+/* =========================
+   FORM
+========================= */
+
+/* Labels cascade */
+.admin-login-card label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+
+  opacity: 0;
+  transform: translateY(-10px);
+  animation: fadeInUp 1.2s ease forwards;
+}
+
+.dark .admin-login-card label {
+  color: #cbd5f5;
+}
+
+/* Form inputs cascade with delay */
+.admin-login-card .form-control {
+  border-radius: 12px;
+  padding: 12px 14px;
+
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  color: #0f172a;
+
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeInUp 0.7s ease forwards;
+}
+
+.dark .admin-login-card .form-control {
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #e5e7eb;
+}
+
+.admin-login-card .form-control::placeholder {
+  color: #6b7280;
+}
+
+.dark .admin-login-card .form-control::placeholder {
+  color: #94a3b8;
+}
+
+.admin-login-card .form-control:focus {
+  outline: none;
+  box-shadow: none;
+  border-color: #dc2626;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.admin-login-card button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px;
+  border-radius: 999px;
+
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  border: none;
+  color: white;
+  font-weight: 600;
+
+  box-shadow: 0 12px 30px rgba(220, 38, 38, 0.35);
+
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s ease forwards;
+  animation-delay: 1.2s; /* button comes after inputs */
+  transition: all 0.25s ease;
+}
+
+.admin-login-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 45px rgba(220, 38, 38, 0.5);
+}
+
+/* =========================
+   ERROR MESSAGE
+========================= */
+
+.error-msg {
+  background: rgba(254, 226, 226, 0.85);
+  color: #b91c1c;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 14px;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.dark .error-msg {
+  background: rgba(185, 28, 28, 0.25);
+  color: #fecaca;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 480px) {
+  .admin-login-card {
+    padding: 28px 22px;
+  }
+}
+
+/* =========================
+   KEYFRAMES
+========================= */
+
+@keyframes adminCardFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-80px) scale(0.9) rotateX(-5deg);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(20px) scale(1.02) rotateX(2deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotateX(0deg);
+  }
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   CASCADING DELAYS
+========================= */
+
+/* automatically apply delays to inputs and labels */
+.admin-login-card label:nth-of-type(1),
+.admin-login-card .form-control:nth-of-type(1) {
+  animation-delay: 1.2s;
+}
+
+.admin-login-card label:nth-of-type(2),
+.admin-login-card .form-control:nth-of-type(2) {
+  animation-delay: 1.2s;
+}
+
+.admin-login-card label:nth-of-type(3),
+.admin-login-card .form-control:nth-of-type(3) {
+  animation-delay: 1.2s;
+}
+
+.admin-login-card label:nth-of-type(4),
+.admin-login-card .form-control:nth-of-type(4) {
+  animation-delay: 1.2s;
+}
+
+/* Add more nth-of-type rules if more inputs exist */

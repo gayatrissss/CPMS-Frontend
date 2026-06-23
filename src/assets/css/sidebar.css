@@ -1,0 +1,13 @@
+.sidebar {
+  width: 240px;
+}
+@media (max-width: 768px) {
+  .sidebar {
+    position: absolute;
+    transform: translateX(-100%);
+    transition: transform .3s ease;
+  }
+  .sidebar.active {
+    transform: translateX(0);
+  }
+}

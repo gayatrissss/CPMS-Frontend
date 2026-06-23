@@ -1,0 +1,81 @@
+.gantt-page {
+  padding: 20px;
+  background: #f8fafc;
+  height:100%;
+}
+
+.gantt-title {
+  font-size: 24px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+/* Buttons */
+.gantt-controls {
+  margin-bottom: 20px;
+}
+
+.gantt-controls button {
+  padding: 8px 14px;
+  margin-right: 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #e5e7eb;
+  font-weight: 500;
+}
+
+.gantt-controls .active-btn {
+  background: #2563eb;
+  color: white;
+}
+
+/* Legend */
+.gantt-legend {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.legend-box {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 6px;
+  border-radius: 4px;
+}
+
+/* Status colors */
+.legend-box.active {
+  background: #3b82f6;
+}
+
+.legend-box.completed {
+  background: #22c55e;
+}
+
+.legend-box.pending {
+  background: #f97316;
+}
+
+/* Gantt bar colors */
+.bar.active .bar-progress {
+  fill: #3b82f6;
+}
+
+.bar.completed .bar-progress {
+  fill: #22c55e;
+}
+
+.bar.pending .bar-progress {
+  fill: #f97316;
+}
+
+/* Chart container */
+.gantt-container {
+  background: white;
+  border-radius: 10px;
+  padding: 12px;
+  overflow-x: auto;
+}

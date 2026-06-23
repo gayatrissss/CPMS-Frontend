@@ -1,0 +1,222 @@
+/* =========================
+   PAGE
+========================= */
+.employee-task-history-page {
+  padding: 24px;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.employee-task-history-page h2 {
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.no-history {
+  opacity: 0.7;
+  font-style: italic;
+}
+
+/* =========================
+   TABLE
+========================= */
+.employee-task-history-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card-bg);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.employee-task-history-table th,
+.employee-task-history-table td {
+  padding: 14px 16px;
+  text-align: left;
+}
+
+.employee-task-history-table thead {
+  background: var(--card-header);
+}
+
+.employee-task-history-table tr:not(:last-child) {
+  border-bottom: 1px solid var(--border);
+}
+
+/* Highlight reassigned tasks (optional) */
+.reassigned-task {
+  background-color: rgba(239, 68, 68, 0.08);
+}
+
+/* =========================
+   STATUS BADGES
+========================= */
+.task-status {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+/* Todo */
+.task-status.todo {
+  background-color: rgba(59, 130, 246, 0.15);
+  color: #2563eb;
+}
+
+/* In progress */
+.task-status.in-progress {
+  background-color: rgba(245, 158, 11, 0.18);
+  color: #d97706;
+}
+
+/* Completed */
+.task-status.completed {
+  background-color: rgba(34, 197, 94, 0.18);
+  color: #16a34a;
+}
+
+/* Failed (future-proof) */
+.task-status.failed {
+  background-color: rgba(239, 68, 68, 0.18);
+  color: #dc2626;
+}
+
+/* =========================
+   THEME VARIABLES
+========================= */
+/* LIGHT MODE */
+:root {
+  --bg: #f8fafc;
+  --text: #0f172a;
+  --card-bg: #ffffff;
+  --card-header: #e5e7eb;
+  --border: #e5e7eb;
+}
+
+/* DARK MODE */
+.dark {
+  --bg: #020617;
+  --text: #e5e7eb;
+  --card-bg: #020617;
+  --card-header: #020617;
+  --border: rgba(255, 255, 255, 0.08);
+}
+/* =========================
+   TASK HISTORY HEADER + SEARCH
+========================= */
+
+.employee-task-history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.task-history-search {
+  width: 260px;
+  padding: 8px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.task-history-search::placeholder {
+  color: #9ca3af;
+}
+
+.task-history-search:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+@media (max-width: 768px) {
+  .employee-team-header,
+  .employee-task-history-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .team-search,
+  .task-history-search {
+    width: 100%;
+  }
+}
+/* =================================
+   MOBILE RESPONSIVE IMPROVEMENTS
+================================= */
+
+/* Tablet */
+@media (max-width: 768px) {
+
+  .employee-task-history-page {
+    padding: 18px;
+  }
+
+  .employee-task-history-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .task-history-search {
+    width: 100%;
+  }
+
+  /* Make table scrollable */
+  .employee-task-history-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .employee-task-history-table th,
+  .employee-task-history-table td {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+}
+
+
+/* Mobile */
+@media (max-width: 480px) {
+
+  .employee-task-history-page {
+    padding: 14px;
+  }
+
+  .employee-task-history-page h2 {
+    font-size: 18px;
+  }
+
+  .employee-task-history-table th,
+  .employee-task-history-table td {
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  .task-status {
+    font-size: 12px;
+    padding: 3px 8px;
+  }
+
+  .task-history-search {
+    font-size: 13px;
+    padding: 7px 10px;
+  }
+}
+
+
+/* Very Small Devices */
+@media (max-width: 360px) {
+
+  .employee-task-history-table th,
+  .employee-task-history-table td {
+    font-size: 11px;
+    padding: 6px;
+  }
+}

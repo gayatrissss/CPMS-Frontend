@@ -1,0 +1,204 @@
+.calendar-page {
+  padding: 25px;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.calendar-header h2 {
+  margin: 0;
+}
+
+.calendar-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,.08);
+}
+
+.fc .fc-toolbar-title {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.fc .fc-daygrid-day {
+  background: #fff;
+}
+
+.fc .fc-daygrid-day-number {
+  font-weight: 600;
+  color: #444;
+}
+
+.fc .fc-daygrid-day-frame {
+  min-height: 140px;
+}
+
+.task-chip {
+  padding: 5px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+
+.event-todo {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.event-progress {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.event-completed {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.calendar-legend {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.calendar-legend span {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 6px;
+}
+
+.todo {
+  background: #dc2626;
+}
+
+.progress {
+  background: #f59e0b;
+}
+
+.completed {
+  background: #16a34a;
+}
+
+.task-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.task-modal {
+  width: 500px;
+  max-width: 95%;
+  max-height: 85vh;
+  overflow-y: auto;
+
+  background: #fff;
+  border-radius: 16px;
+  padding: 25px;
+
+  scrollbar-width: thin;
+}
+
+.task-modal h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+.task-modal::-webkit-scrollbar {
+  width: 8px;
+}
+
+.task-modal::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.task-modal::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+.task-modal::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+.task-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.progress-section {
+  margin-top: 20px;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.progress-bar {
+  height: 10px;
+  background: #e5e7eb;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #2563eb;
+}
+
+.close-btn {
+  margin-top: 20px;
+  width: 100%;
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  opacity: .9;
+}
+.chat-fab {
+  position: absolute;
+  bottom: 70px;
+  right: 20px;
+  background: #007bff;
+  color: white;
+  border-radius: 50%;
+  padding: 12px;
+}
+.attachment-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: #eef5ff;
+  color: #0052cc;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.attachment-link:hover {
+  background: #d8e8ff;
+  transform: translateY(-1px);
+}

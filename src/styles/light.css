@@ -1,0 +1,29 @@
+body {
+  background-color: #f4f6f8;
+  color: #111827;
+}
+
+.admin-sidebar {
+  background-color: #0f172a;
+  color: white;
+}
+
+.admin-content {
+  background-color: #f4f6f8;
+}
+
+.card,
+table,
+.create-project,
+.employee-form,
+.manager-form {
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+input,
+select {
+  background: #ffffff;
+  color: #111827;
+  border: 1px solid #d1d5db;
+}

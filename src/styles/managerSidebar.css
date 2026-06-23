@@ -1,0 +1,209 @@
+/* ===============================
+   THEME VARIABLES (OPTIONAL)
+================================ */
+:root {
+  --sidebar-bg: #1f2937;
+  --sidebar-border: #111827;
+  --sidebar-text: #ffffff;
+  --sidebar-muted: #d1d5db;
+  --sidebar-hover: #374151;
+  --sidebar-active: #2563eb;
+}
+
+/* ===============================
+   SIDEBAR BASE
+================================ */
+.manager-sidebar {
+  width: 240px;
+  min-height: 100vh;
+  background-color: var(--sidebar-bg);
+  color: var(--sidebar-text);
+  padding: 20px 16px;
+  border-right: 1px solid var(--sidebar-border);
+  transition: width 0.3s ease, padding 0.3s ease;
+  overflow: hidden;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* ===============================
+   COLLAPSED STATE
+================================ */
+.manager-sidebar.collapsed {
+  width: 70px;
+  padding: 20px 10px;
+}
+
+.manager-sidebar.collapsed .sidebar-title,
+.manager-sidebar.collapsed a span,
+.manager-sidebar.collapsed .sidebar-item span {
+  display: none;
+}
+
+/* ===============================
+   TOGGLE BUTTON
+================================ */
+.sidebar-toggle {
+  position: absolute;
+  top: 10px;
+  right: -12px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: none;
+  background-color: #374151;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sidebar-toggle:hover {
+  background-color: var(--sidebar-active);
+}
+
+/* ===============================
+   TITLE
+================================ */
+.sidebar-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  white-space: nowrap;
+}
+
+/* ===============================
+   LINKS
+================================ */
+.manager-sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--sidebar-muted);
+  font-weight: 500;
+  transition: background 0.2s ease, color 0.2s ease;
+  white-space: nowrap;
+}
+
+/* Hover */
+.manager-sidebar a:hover {
+  background-color: var(--sidebar-hover);
+  color: var(--sidebar-text);
+}
+
+/* Active */
+.manager-sidebar a.active {
+  background-color: var(--sidebar-active);
+  color: white;
+  font-weight: 600;
+}
+
+/* ===============================
+   DROPDOWN TRIGGER (ANALYTICS)
+================================ */
+.manager-sidebar .sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  color: var(--sidebar-muted);
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.manager-sidebar .sidebar-item:hover {
+  background-color: var(--sidebar-hover);
+  color: white;
+}
+
+/* ===============================
+   DROPDOWN MENU
+================================ */
+.sidebar-dropdown {
+  margin-left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sidebar-dropdown-item {
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: var(--sidebar-muted);
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.sidebar-dropdown-item:hover {
+  background-color: var(--sidebar-hover);
+  color: white;
+}
+
+/* Hide dropdown when collapsed */
+.manager-sidebar.collapsed .sidebar-dropdown {
+  display: none;
+}
+
+/* ===============================
+   ICON ALIGNMENT
+================================ */
+.manager-sidebar a span,
+.manager-sidebar .sidebar-item span {
+  flex: 1;
+}
+
+/* Center icons when collapsed */
+.manager-sidebar.collapsed a,
+.manager-sidebar.collapsed .sidebar-item {
+  justify-content: center;
+  padding: 12px 0;
+}
+/* Sidebar full height + column layout */
+.manager-sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Push all menu items up */
+.manager-sidebar > a,
+.manager-sidebar > .sidebar-item,
+.manager-sidebar > .sidebar-dropdown {
+  flex-shrink: 0;
+}
+
+/* Footer ko bottom push karo */
+.sidebar-footer {
+  margin-top: auto;   /* 🔥 THIS IS KEY */
+  padding: 10px;
+  border-top: 1px solid #eee;
+}
+
+/* Logout button styling */
+.logout-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #ff4d4f;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.logout-btn:hover {
+  background: #d9363e;
+}

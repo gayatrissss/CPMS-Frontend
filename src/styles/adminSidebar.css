@@ -1,0 +1,230 @@
+/* ===============================
+   SIDEBAR BASE
+================================ */
+.admin-sidebar {
+  width: 240px;
+  min-height: 100vh;
+  height: 100vh;
+
+  background: #1f2937;
+  color: #fff;
+
+  border-right: 1px solid #111827;
+
+  display: flex;
+  flex-direction: column;
+
+  position: sticky;
+  top: 0;
+
+  overflow: hidden;
+
+  transition: width 0.3s ease, padding 0.3s ease;
+
+  padding: 20px 16px;
+}
+
+/* ===============================
+   COLLAPSED STATE
+================================ */
+.admin-sidebar.collapsed {
+  width: 70px;
+  padding: 20px 10px;
+}
+
+.admin-sidebar.collapsed .logo,
+.admin-sidebar.collapsed .sidebar-item span,
+.admin-sidebar.collapsed .sidebar-dropdown {
+  display: none;
+}
+
+/* ===============================
+   TOGGLE BUTTON
+================================ */
+.sidebar-toggle {
+  position: absolute;
+  top: 10px;
+  right: -12px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: none;
+  background-color: #374151;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.sidebar-toggle:hover {
+  background-color: #2563eb;
+  color: #fff;
+}
+
+/* ===============================
+   LOGO
+================================ */
+.logo {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  white-space: nowrap;
+}
+
+/* ===============================
+   LINKS
+================================ */
+.admin-sidebar a,
+.admin-sidebar .sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #d1d5db; /* muted text */
+  font-weight: 500;
+  transition: background 0.2s ease, color 0.2s ease;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.admin-sidebar a:hover,
+.admin-sidebar .sidebar-item:hover {
+  background-color: #374151;
+  color: white;
+}
+
+/* Active link */
+.admin-sidebar a.active {
+  background-color: #2563eb;
+  color: white;
+  font-weight: 600;
+}
+
+.sidebar-dropdown {
+  margin-left: 16px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 4px;
+
+  animation: dropdownFade .25s ease;
+}
+
+@keyframes dropdownFade {
+
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+/* Dropdown item */
+.sidebar-dropdown-item {
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #d1d5db;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.sidebar-dropdown-item:hover {
+  background-color: #374151;
+  color: white;
+}
+/* Sidebar layout fix */
+.admin-sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Push footer to bottom */
+.admin-sidebar nav {
+  flex: 1;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  padding-right: 4px;
+
+  scrollbar-width: thin;
+  scrollbar-color: #4b5563 transparent;
+}
+
+.sidebar-footer {
+  flex-shrink: 0;
+
+  padding: 12px;
+
+  border-top: 1px solid rgba(255,255,255,.1);
+
+  background: #1f2937;
+}
+
+/* Logout button */
+.logout-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #ff4d4f;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.logout-btn:hover {
+  background: #d9363e;
+}
+.admin-sidebar nav::-webkit-scrollbar {
+  width: 6px;
+}
+
+.admin-sidebar nav::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.admin-sidebar nav::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-radius: 10px;
+}
+
+.admin-sidebar nav::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+@media (max-width: 768px) {
+
+  .admin-sidebar {
+    width: 220px;
+    height: 100vh;
+  }
+
+  .admin-sidebar.collapsed {
+    width: 65px;
+  }
+
+}
+
+@media (max-height: 700px) {
+
+  .admin-sidebar nav {
+    overflow-y: auto;
+  }
+
+}

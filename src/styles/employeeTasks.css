@@ -1,0 +1,282 @@
+/* ========================================
+   EMPLOYEE TASKS PAGE - MATCH TEAM TABLE STYLE
+======================================== */
+
+/* -------------------------------
+   COLOR VARIABLES
+-------------------------------- */
+:root {
+  --bg-main: #f9fafb;
+  --bg-card: #ffffff;
+  --bg-soft: #f1f5f9;
+  --text-main: #111827;
+  --border-color: #e5e7eb;
+  --primary: #6366f1;
+  --pending: #f59e0b;
+  --active: #3b82f6;
+  --completed: #22c55e;
+}
+
+[data-theme="dark"] {
+  --bg-main: #1f2937;
+  --bg-card: #111827;
+  --bg-soft: #374151;
+  --text-main: #f9fafb;
+  --border-color: #4b5563;
+  --primary: #6366f1;
+  --pending: #f59e0b;
+  --active: #3b82f6;
+  --completed: #22c55e;
+}
+
+/* -------------------------------
+   PAGE CONTAINER
+-------------------------------- */
+.employee-page {
+  padding: 30px 20px;
+  background: var(--bg-main);
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  color: var(--text-main);
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+/* -------------------------------
+   CARD / TABLE WRAPPER
+-------------------------------- */
+.employee-page-content {
+  background: var(--bg-card);
+  padding: 22px;
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+  width: 100%;
+  overflow-x: auto;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.employee-page-content:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.employee-page-content h2 {
+  margin-bottom: 20px;
+  color: var(--text-main);
+}
+
+/* -------------------------------
+   TASK TABLE
+-------------------------------- */
+.employee-tasks-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px; /* ensures all columns visible */
+}
+
+.employee-tasks-table th,
+.employee-tasks-table td {
+  border: 1px solid var(--border-color);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.employee-tasks-table th {
+  background-color: var(--bg-soft);
+  font-weight: 600;
+}
+
+.employee-tasks-table tr:nth-child(even) {
+  background-color: var(--bg-soft);
+}
+
+/* -------------------------------
+   STATUS BADGES
+-------------------------------- */
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  text-transform: capitalize;
+  transition: all 0.3s ease;
+}
+
+.status-badge.todo {
+  background-color: #fff;
+}
+
+.status-badge.active {
+  background-color: #fff;
+}
+
+.status-badge.completed {
+  background-color: #fff;
+  text-decoration: line-through;
+}
+
+/* -------------------------------
+   RESPONSIVE
+-------------------------------- */
+@media (max-width: 768px) {
+  .employee-page {
+    padding: 16px;
+  }
+
+  .employee-tasks-table {
+    min-width: 100%;
+    font-size: 14px;
+  }
+
+  .employee-tasks-table th,
+  .employee-tasks-table td {
+    padding: 8px;
+  }
+}
+
+.priority.low {
+  color: #16a34a;
+}
+
+.priority.medium {
+  color: #f59e0b;
+}
+
+.priority.high {
+  color: #dc2626;
+  font-weight: 600;
+}
+/* =========================
+   EMPLOYEE TASKS HEADER + SEARCH
+========================= */
+
+.employee-tasks-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+/* Search input */
+.employee-task-search {
+  width: 260px;
+  padding: 8px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  transition: all 0.2s ease;
+  background-color: #fff;
+}
+
+.employee-task-search::placeholder {
+  color: #9ca3af;
+}
+
+.employee-task-search:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+@media (max-width: 768px) {
+  .employee-tasks-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .employee-task-search {
+    width: 100%;
+  }
+}
+/* =====================================
+   IMPROVED MOBILE RESPONSIVENESS
+===================================== */
+
+/* Tablet */
+@media (max-width: 768px) {
+
+  .employee-page {
+    padding: 16px;
+  }
+
+  .employee-page-content {
+    padding: 16px;
+  }
+
+  /* Header stacked */
+  .employee-tasks-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .employee-task-search {
+    width: 100%;
+  }
+
+  /* Make table scroll properly */
+  .employee-page-content {
+    overflow-x: auto;
+  }
+
+  .employee-tasks-table {
+    min-width: 650px; /* keeps structure intact */
+  }
+
+  .employee-tasks-table th,
+  .employee-tasks-table td {
+    padding: 8px;
+    font-size: 13px;
+  }
+}
+
+
+/* Mobile */
+@media (max-width: 480px) {
+
+  .employee-page {
+    padding: 12px;
+  }
+
+  .employee-page-content {
+    padding: 14px;
+  }
+
+  .employee-page-content h2 {
+    font-size: 18px;
+  }
+
+  .employee-tasks-table {
+    min-width: 600px; /* allow horizontal scroll */
+  }
+
+  .employee-tasks-table th,
+  .employee-tasks-table td {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+
+  .status-badge {
+    font-size: 11px;
+    padding: 3px 8px;
+  }
+
+  .employee-task-search {
+    font-size: 13px;
+    padding: 7px 10px;
+  }
+}
+
+
+/* Very Small Devices */
+@media (max-width: 360px) {
+
+  .employee-tasks-table th,
+  .employee-tasks-table td {
+    font-size: 11px;
+    padding: 6px;
+  }
+}

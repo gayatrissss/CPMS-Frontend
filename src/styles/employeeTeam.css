@@ -1,0 +1,329 @@
+/* ===============================
+   EMPLOYEE TEAM PAGE
+   Dark/Light Mode Compatible & Responsive
+================================ */
+
+/* -------------------------------
+   COLOR VARIABLES
+-------------------------------- */
+:root {
+  /* Light mode colors */
+  --bg-main: #f9fafb;
+  --bg-card: #ffffff;
+  --bg-soft: #f3f4f6;
+  --text-main: #111827;
+  --text-muted: #6b7280;
+  --border-color: #e5e7eb;
+  --primary: #4f46e5;
+  --shadow-color: rgba(0, 0, 0, 0.05);
+}
+
+[data-theme="dark"] {
+  --bg-main: #1f2937;
+  --bg-card: #111827;
+  --bg-soft: #374151;
+  --text-main: #f9fafb;
+  --text-muted: #d1d5db;
+  --border-color: #4b5563;
+  --primary: #6366f1;
+  --shadow-color: rgba(0, 0, 0, 0.4);
+}
+
+/* -------------------------------
+   PAGE STYLING
+-------------------------------- */
+.employee-team-page {
+  padding: 40px 30px;
+  width: 100%;
+  min-height: 100vh;
+  background: var(--bg-main);
+  color: var(--text-main);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+/* -------------------------------
+   CARD WRAPPER
+-------------------------------- */
+.team-card {
+  background: var(--bg-card);
+  padding: 25px;
+  border-radius: 20px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 15px 30px var(--shadow-color);
+  width: 100%;
+  overflow-x: auto;
+  transition: all 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 40px var(--shadow-color);
+}
+
+/* -------------------------------
+   TABLE STYLING
+-------------------------------- */
+.team-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+  font-size: 15px;
+}
+
+.team-table th,
+.team-table td {
+  border: 1px solid var(--border-color);
+  padding: 12px 15px;
+  text-align: left;
+  vertical-align: middle;
+  transition: background 0.3s ease;
+}
+
+.team-table th {
+  background-color: var(--bg-soft);
+  font-weight: 600;
+  color: var(--text-main);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.team-table tr:nth-child(even) {
+  background-color: var(--bg-soft);
+}
+
+.team-table tr:hover {
+  background-color: var(--primary);
+  color: #fff;
+}
+
+.team-table td:last-child,
+.team-table th:last-child {
+  min-width: 200px;
+}
+
+/* -------------------------------
+   STATUS BADGES
+-------------------------------- */
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+.status-employee {
+  background-color: #10b981; /* green */
+}
+
+.status-manager {
+  background-color: #f59e0b; /* amber */
+}
+
+/* -------------------------------
+   ACTION BUTTONS
+-------------------------------- */
+.team-table .view-btn {
+  background-color: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 7px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.team-table .view-btn:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* -------------------------------
+   RESPONSIVE
+-------------------------------- */
+@media (max-width: 1024px) {
+  .employee-team-page {
+    padding: 30px 20px;
+  }
+  
+  .team-table {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .employee-team-page {
+    padding: 20px 12px;
+  }
+  
+  .team-card {
+    padding: 18px;
+  }
+
+  .team-table th,
+  .team-table td {
+    padding: 8px 10px;
+  }
+
+  .team-table .view-btn {
+    padding: 5px 12px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .team-table {
+    font-size: 13px;
+  }
+
+  .team-table td:last-child,
+  .team-table th:last-child {
+    min-width: 140px;
+  }
+}
+/* =========================
+   TEAM PAGE HEADER + SEARCH
+========================= */
+
+.employee-team-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.team-search {
+  width: 260px;
+  padding: 8px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.team-search::placeholder {
+  color: #9ca3af;
+}
+
+.team-search:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+@media (max-width: 768px) {
+  .employee-team-header,
+  .employee-task-history-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .team-search,
+  .task-history-search {
+    width: 100%;
+  }
+}
+/* =====================================
+   IMPROVED MOBILE COMPATIBILITY
+===================================== */
+
+/* Tablet Improvements */
+@media (max-width: 768px) {
+
+  .employee-team-page {
+    padding: 18px 12px;
+  }
+
+  .team-card {
+    padding: 16px;
+  }
+
+  .employee-team-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .team-search {
+    width: 100%;
+  }
+
+  .team-table {
+    min-width: 600px;
+  }
+
+  .team-table th,
+  .team-table td {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .status-badge {
+    font-size: 11px;
+    padding: 3px 8px;
+  }
+
+  .team-table .view-btn {
+    font-size: 12px;
+    padding: 5px 10px;
+  }
+}
+
+
+/* Mobile - Card Layout Instead of Table */
+@media (max-width: 480px) {
+
+  .team-table {
+    border: none;
+    min-width: 100%;
+  }
+
+  .team-table thead {
+    display: none;
+  }
+
+  .team-table,
+  .team-table tbody,
+  .team-table tr,
+  .team-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .team-table tr {
+    background: var(--bg-card);
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px var(--shadow-color);
+    border: 1px solid var(--border-color);
+  }
+
+  .team-table td {
+    border: none;
+    padding: 6px 0;
+    font-size: 13px;
+  }
+
+  .team-table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    display: block;
+    color: var(--text-muted);
+    margin-bottom: 2px;
+    font-size: 12px;
+  }
+
+  .team-table td:last-child {
+    margin-top: 8px;
+  }
+
+  .team-table .view-btn {
+    width: 100%;
+    text-align: center;
+  }
+}

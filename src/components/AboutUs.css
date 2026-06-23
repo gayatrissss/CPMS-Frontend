@@ -1,0 +1,193 @@
+/* =========================
+   THEME VARIABLES (Already Good)
+========================= */
+:root {
+  --bg-main: #ffffff;
+  --bg-soft: #f5f7fa;
+  --text-main: #333;
+  --text-muted: #555;
+  --heading: #0f2027;
+  --shadow: rgba(0, 0, 0, 0.15);
+}
+
+body.dark {
+  --bg-main: #0b1217;
+  --bg-soft: #101820;
+  --text-main: #e6e6e6;
+  --text-muted: #b5b5b5;
+  --heading: #e9f1f7;
+  --shadow: rgba(0, 0, 0, 0.6);
+}
+
+/* =========================
+   PAGE BASE
+========================= */
+.about-page {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: var(--bg-main);
+  color: var(--text-main);
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+/* =========================
+   HERO SECTION (More Modern)
+========================= */
+.about-hero {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  padding: 130px 20px 110px;
+  text-align: center;
+}
+
+.about-hero h1 {
+  font-size: clamp(36px, 5vw, 56px);
+  margin-bottom: 16px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.about-hero p {
+  font-size: clamp(16px, 2vw, 18px);
+  opacity: 0.9;
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+/* =========================
+   CONTENT SECTIONS
+========================= */
+.about-section {
+  display: flex;
+  align-items: center;
+  gap: 70px;
+  padding: 110px 10%;
+  flex-wrap: wrap;
+  transition: all 0.3s ease;
+}
+
+.about-section.reverse {
+  flex-direction: row-reverse;
+}
+
+/* TEXT */
+.about-text {
+  flex: 1 1 480px;
+}
+
+.about-text h2 {
+  font-size: clamp(28px, 4vw, 36px);
+  margin-bottom: 20px;
+  color: var(--heading);
+  position: relative;
+}
+
+/* Underline Accent (Modern touch) */
+.about-text h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin-top: 10px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #4caf50, #00c9a7);
+}
+
+.about-text p {
+  font-size: 20px;
+  line-height: 1.8;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+/* IMAGE */
+.about-image {
+  flex: 1 1 420px;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px var(--shadow);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Smooth floating effect */
+.about-image img:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 25px 60px var(--shadow);
+}
+
+/* =========================
+   GLOBAL PRESENCE SECTION
+========================= */
+.about-global {
+  background: var(--bg-soft);
+  padding: 110px 12%;
+  text-align: center;
+  transition: background 0.3s ease;
+}
+
+.about-global h2 {
+  font-size: clamp(26px, 4vw, 34px);
+  margin-bottom: 20px;
+  color: var(--heading);
+}
+
+.about-global h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin: 12px auto 0;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #4caf50, #00c9a7);
+}
+
+.about-global p {
+  max-width: 850px;
+  margin: auto;
+  font-size: 17px;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+
+/* =========================
+   RESPONSIVE BREAKPOINTS
+========================= */
+@media (max-width: 992px) {
+  .about-section {
+    gap: 50px;
+    padding: 90px 8%;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-section.reverse {
+    flex-direction: column;
+  }
+
+  .about-text h2::after {
+    margin: 12px auto 0;
+  }
+
+  .about-image img {
+    max-width: 90%;
+    margin: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-hero {
+    padding: 100px 15px 80px;
+  }
+
+  .about-global {
+    padding: 80px 8%;
+  }
+}

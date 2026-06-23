@@ -1,0 +1,32 @@
+.task-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.task-form input,
+.task-form select,
+.task-form textarea {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.task-form textarea {
+  resize: none;
+  height: 60px;
+}
+
+.task-form button {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.task-form button:hover {
+  background: #b52b3a;
+}

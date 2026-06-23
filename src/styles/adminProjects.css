@@ -1,0 +1,88 @@
+/* Reuse departments.css for Projects page styling */
+
+/* FORM */
+.dept-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.dept-form input,
+.dept-form select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.dept-form button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* TABLE */
+.dept-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dept-table th,
+.dept-table td {
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.active {
+  color: green;
+  font-weight: bold;
+}
+
+.inactive {
+  color: red;
+  font-weight: bold;
+}
+
+.completed {
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.edit-btn {
+  background: #f59e0b;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.no-data {
+  text-align: center;
+  padding: 15px;
+}
+
+/* SEARCH BAR */
+.dept-search {
+  width: 240px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+  font-size: 14px;
+}
+
+.dept-search:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}

@@ -1,0 +1,198 @@
+.managers-page {
+  padding: 20px;
+}
+
+.manager-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.manager-form input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.manager-form button {
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.manager-form button:hover {
+  background-color: #15803d;
+}
+
+.managers-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.managers-table th,
+.managers-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.managers-table th {
+  background-color: #f8f9fa;
+}
+
+.edit-btn {
+  background-color: #facc15;
+  border: none;
+  padding: 6px 10px;
+  margin-right: 6px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.delete-btn {
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.edit-btn:hover {
+  background-color: #eab308;
+}
+
+.delete-btn:hover {
+  background-color: #b91c1c;
+}
+.managers-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.manager-search {
+  width: 260px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+  font-size: 14px;
+}
+
+.manager-search:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+/* ===============================
+   MANAGERS PAGE – MOBILE SUPPORT
+   (ADD ONLY, NO CHANGES ABOVE)
+================================ */
+
+/* ---------- Tablet ---------- */
+@media (max-width: 1024px) {
+  .manager-form {
+    flex-wrap: wrap;
+  }
+
+  .manager-form input {
+    flex: 1 1 0px;
+  }
+
+  .manager-search {
+    width: 220px;
+  }
+}
+
+/* ===============================
+   MANAGERS PAGE – MOBILE CARD VIEW
+================================ */
+
+@media (max-width: 768px) {
+
+  .managers-page {
+    padding: 15px;
+  }
+
+  .managers-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .manager-search {
+    width: 100%;
+  }
+
+  .manager-form {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .manager-form input,
+  .manager-form button {
+    width: 100%;
+  }
+
+  /* ===== TABLE TO CARD CONVERSION ===== */
+
+  .managers-table,
+  .managers-table thead,
+  .managers-table tbody,
+  .managers-table th,
+  .managers-table td,
+  .managers-table tr {
+    display: block;
+    width: 100%;
+  }
+
+  .managers-table thead {
+    display: none;
+  }
+
+  .managers-table tr {
+    margin-bottom: 15px;
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  }
+
+  .managers-table td {
+    border: none;
+    padding: 8px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+  }
+
+  .managers-table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #374151;
+  }
+
+  .edit-btn,
+  .delete-btn {
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+}
+
+/* ---------- Small Mobile ---------- */
+@media (max-width: 480px) {
+  .managers-table td {
+    font-size: 13px;
+  }
+
+  .edit-btn,
+  .delete-btn {
+    font-size: 12px;
+    padding: 5px 8px;
+  }
+}

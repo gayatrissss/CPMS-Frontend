@@ -1,0 +1,46 @@
+.department-gantt-container {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.department-gantt-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+/* Task Status Colors */
+.gantt-todo .bar {
+  fill: #ffc107 !important; /* yellow */
+}
+
+.gantt-inprogress .bar {
+  fill: #17a2b8 !important; /* cyan */
+}
+
+.gantt-completed .bar {
+  fill: #28a745 !important; /* green */
+}
+
+/* Popup Styling */
+.gantt-popup {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 6px;
+  font-family: 'Segoe UI', sans-serif;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.gantt-popup h5 {
+  margin: 0 0 5px 0;
+  font-size: 14px;
+}
+
+.gantt-popup p {
+  margin: 2px 0;
+  font-size: 12px;
+}

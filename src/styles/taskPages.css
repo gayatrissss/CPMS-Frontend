@@ -1,0 +1,257 @@
+/* =========================
+   GLOBAL TASK PAGE
+========================= */
+
+.task-page {
+  min-height: 90vh;
+  padding: 80px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.5s ease;
+}
+
+/* Light Mode */
+.task-page.light {
+  background-color: #f0f0f0;
+}
+
+/* Dark Mode */
+.task-page.dark {
+  background-color: #121212;
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.task-title {
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Light Gradient */
+.task-page.light .task-title {
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Dark Gradient */
+.task-page.dark .task-title {
+  background: linear-gradient(135deg, #f0f, #0ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.task-description {
+  font-size: 1.1rem;
+  line-height: 1.5rem;
+  max-width: 800px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.task-page.light .task-description {
+  color: #333;
+}
+
+.task-page.dark .task-description {
+  color: #ddd;
+}
+
+/* =========================
+   CARD GRID
+========================= */
+
+.task-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* =========================
+   CARD STYLE
+========================= */
+
+.task-card {
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Light Card */
+.task-page.light .task-card {
+  background-color: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Dark Card */
+.task-page.dark .task-card {
+  background-color: #1f1f1f;
+  box-shadow: 0 10px 30px rgba(255, 0, 255, 0.3);
+}
+
+/* Hover Effect */
+.task-card:hover {
+  transform: translateY(-10px) scale(1.05);
+}
+
+.task-page.light .task-card:hover {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.task-page.dark .task-card:hover {
+  box-shadow: 0 20px 40px rgba(255, 0, 255, 0.5);
+}
+
+/* =========================
+   CARD TITLE
+========================= */
+
+.task-card h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Light Gradient */
+.task-page.light .task-card h2 {
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Dark Gradient */
+.task-page.dark .task-card h2 {
+  background: linear-gradient(135deg, #f0f, #0ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* =========================
+   CARD TEXT
+========================= */
+
+.task-card p {
+  font-size: 1.1rem;
+  margin-top: 15px;
+  line-height: 1.5rem;
+}
+
+.task-page.light .task-card p {
+  color: #333;
+}
+
+.task-page.dark .task-card p {
+  color: #ddd;
+}
+/* =====================================
+   TIME TRACKING VARIANT
+===================================== */
+
+/* Light Background */
+.task-page.time-tracking.light {
+  background-color: #f0f8ff;
+}
+
+/* Light Gradient */
+.task-page.time-tracking.light .task-title,
+.task-page.time-tracking.light .task-card h2 {
+  background: linear-gradient(135deg, #36d1dc, #5b86e5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Dark Gradient */
+.task-page.time-tracking.dark .task-title,
+.task-page.time-tracking.dark .task-card h2 {
+  background: linear-gradient(135deg, #0ff, #0f0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Dark Glow Shadow */
+.task-page.time-tracking.dark .task-card {
+  box-shadow: 0 10px 30px rgba(0, 255, 255, 0.3);
+}
+
+.task-page.time-tracking.dark .task-card:hover {
+  box-shadow: 0 20px 40px rgba(0, 255, 255, 0.5);
+}
+/* =====================================
+   CHARTS & REPORTS VARIANT
+===================================== */
+
+/* Light Background */
+.task-page.charts.light {
+  background-color: #fffaf0;
+}
+
+/* Light Gradient */
+.task-page.charts.light .task-title,
+.task-page.charts.light .task-card h2 {
+  background: linear-gradient(135deg, #f7971e, #ffd200);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Dark Gradient */
+.task-page.charts.dark .task-title,
+.task-page.charts.dark .task-card h2 {
+  background: linear-gradient(135deg, #ff0, #f0f);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Dark Glow */
+.task-page.charts.dark .task-card {
+  box-shadow: 0 10px 30px rgba(255, 255, 0, 0.3);
+}
+
+.task-page.charts.dark .task-card:hover {
+  box-shadow: 0 20px 40px rgba(255, 255, 0, 0.5);
+}
+/* =====================================
+   RESOURCE PLANNING VARIANT
+===================================== */
+
+/* Light Background */
+.task-page.resource.light {
+  background-color: #f0fff0;
+}
+
+/* Light Gradient */
+.task-page.resource.light .task-title,
+.task-page.resource.light .task-card h2 {
+  background: linear-gradient(135deg, #76b852, #8DC26F);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Dark Gradient */
+.task-page.resource.dark .task-title,
+.task-page.resource.dark .task-card h2 {
+  background: linear-gradient(135deg, #0f0, #0ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Dark Glow Shadow */
+.task-page.resource.dark .task-card {
+  box-shadow: 0 10px 30px rgba(0, 255, 128, 0.3);
+}
+
+.task-page.resource.dark .task-card:hover {
+  box-shadow: 0 20px 40px rgba(0, 255, 128, 0.5);
+}

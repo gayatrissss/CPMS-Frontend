@@ -1,0 +1,344 @@
+/* =====================================================
+   GLOBAL RESET
+===================================================== */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  overflow-x: hidden;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f5f7fb;
+  color: #222;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* =====================================================
+   IMAGES
+===================================================== */
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font-size: 15px;
+}
+
+/* =====================================================
+   TABLES
+===================================================== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-card {
+  overflow-x: auto;
+}
+
+/* =====================================================
+   FORM ELEMENTS
+===================================================== */
+
+input,
+textarea,
+select {
+  width: 100%;
+  max-width: 100%;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* =====================================================
+   FLEX FIX
+===================================================== */
+
+.flex {
+  display: flex;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+/* =====================================================
+   COMMON CONTAINER
+===================================================== */
+
+.container,
+.page-container,
+.main-container {
+  width: 100%;
+  max-width: 1600px;
+  margin: auto;
+}
+
+/* =====================================================
+   RESPONSIVE GRID
+===================================================== */
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* =====================================================
+   MODALS
+===================================================== */
+
+.modal,
+.task-modal,
+.popup,
+.dialog {
+  max-width: 95vw;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+/* =====================================================
+   SIDEBARS
+===================================================== */
+
+.sidebar {
+  flex-shrink: 0;
+}
+
+.main-content {
+  width: 100%;
+  min-width: 0;
+}
+
+/* =====================================================
+   LAPTOP (1400px)
+===================================================== */
+
+@media (max-width:1400px){
+
+html{
+font-size:15px;
+}
+
+.grid-4{
+grid-template-columns:repeat(3,1fr);
+}
+
+}
+
+/* =====================================================
+   TABLET LANDSCAPE
+===================================================== */
+
+@media (max-width:1200px){
+
+.grid-4{
+grid-template-columns:repeat(2,1fr);
+}
+
+.grid-3{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width:992px){
+
+html{
+font-size:15px;
+}
+
+.grid-4,
+.grid-3,
+.grid-2{
+grid-template-columns:1fr;
+}
+
+.form-row{
+display:flex !important;
+flex-direction:column !important;
+gap:15px;
+}
+
+.jira-container,
+.calendar-layout,
+.dashboard-layout,
+.discussion-layout{
+display:flex !important;
+flex-direction:column !important;
+}
+
+.sidebar,
+.jira-sidebar,
+.right-panel,
+.left-panel{
+width:100% !important;
+max-width:100% !important;
+}
+
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width:768px){
+
+html{
+font-size:14px;
+}
+
+body{
+overflow-x:hidden;
+}
+
+h1{
+font-size:26px !important;
+}
+
+h2{
+font-size:22px !important;
+}
+
+h3{
+font-size:18px !important;
+}
+
+.page-container,
+.container,
+.main-container,
+.jira-page,
+.calendar-page{
+padding:15px !important;
+}
+
+button{
+width:100%;
+}
+
+.jira-actions,
+.action-buttons,
+.button-group{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.task-modal,
+.modal,
+.popup{
+width:95%;
+padding:18px;
+}
+
+}
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width:576px){
+
+html{
+font-size:13px;
+}
+
+.page-container,
+.container,
+.main-container{
+padding:10px !important;
+}
+
+table{
+font-size:13px;
+}
+
+th,
+td{
+padding:8px;
+}
+
+input,
+textarea,
+select{
+padding:10px;
+}
+
+}
+
+/* =====================================================
+   VERY SMALL DEVICE
+===================================================== */
+
+@media (max-width:420px){
+
+html{
+font-size:12px;
+}
+
+h1{
+font-size:22px !important;
+}
+
+h2{
+font-size:18px !important;
+}
+
+h3{
+font-size:16px !important;
+}
+
+}

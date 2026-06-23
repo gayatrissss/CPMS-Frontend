@@ -1,0 +1,494 @@
+/* ProjectDetails.css */
+
+.project-details-container {
+  padding: 20px;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.project-header {
+  margin-bottom: 20px;
+}
+
+.project-header h2 {
+  font-size: 28px;
+  color: #0284c7;
+  margin-bottom: 8px;
+}
+
+.project-header p {
+  margin: 4px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.tasks-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.tasks-table th,
+.tasks-table td {
+  padding: 12px 16px;
+  text-align: left;
+}
+
+.tasks-table th {
+  background-color: #0284c7;
+  color: white;
+  font-weight: 600;
+}
+
+.tasks-table td {
+  border-bottom: 1px solid #ddd;
+  color: #333;
+}
+
+.tasks-table tr:last-child td {
+  border-bottom: none;
+}
+
+.tasks-table tr:hover {
+  background-color: #f1f5f9;
+}
+
+.status {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+  text-align: center;
+  width: 100px;
+}
+
+/* Status Colors */
+.status.pending {
+  background-color: #fde68a;
+  color: #92400e;
+}
+
+.status.active {
+  background-color: #93c5fd;
+  color: #1e40af;
+}
+
+.status.completed {
+  background-color: #86efac;
+  color: #166534;
+}
+
+@media (max-width: 768px) {
+  .tasks-table th,
+  .tasks-table td {
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+
+  .project-header h2 {
+    font-size: 22px;
+  }
+}
+.task-search {
+  margin: 15px 0;
+}
+
+.task-search input {
+  width: 100%;
+  padding: 8px;
+}
+/* ProjectDetails.css */
+
+.project-details-container {
+  padding: 20px;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.project-header {
+  margin-bottom: 20px;
+}
+
+.project-header h2 {
+  font-size: 28px;
+  color: #0284c7;
+  margin-bottom: 8px;
+}
+
+.project-header p {
+  margin: 4px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+/* PROJECT DROPDOWN & ASSIGN BUTTON */
+.project-dropdown {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.project-dropdown select {
+  padding: 8px 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  min-width: 200px;
+}
+
+.assign-btn {
+  padding: 8px 14px;
+  background: #0284c7;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.assign-btn:hover {
+  background: #0369a1;
+}
+
+/* TASK SEARCH */
+.task-search {
+  margin: 15px 0;
+}
+
+.task-search input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* TASK TABLE */
+.tasks-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: visible !important;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.tasks-table th,
+.tasks-table td {
+  padding: 12px 16px;
+  text-align: left;
+}
+
+.tasks-table th {
+  background-color: #0284c7;
+  color: white;
+  font-weight: 600;
+}
+
+.tasks-table td {
+  border-bottom: 1px solid #ddd;
+  color: #333;
+  overflow:visible !important;
+  position: relative;
+}
+
+.tasks-table tr:last-child td {
+  border-bottom: none;
+}
+
+.tasks-table tr:hover {
+  background-color: #f1f5f9;
+}
+
+.status {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+  text-align: center;
+  width: 100px;
+}
+
+/* Status Colors */
+.status.pending {
+  background-color: #fde68a;
+  color: #92400e;
+}
+
+.status.active {
+  background-color: #93c5fd;
+  color: #1e40af;
+}
+
+.status.completed {
+  background-color: #86efac;
+  color: #166534;
+}
+
+.pt-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px; /* important for small screens */
+}
+
+/* ✅ MAIN FIX */
+.pt-modal-scroll {
+  background: var(--modal-bg);
+  color: var(--modal-text);
+  width: 500px;
+  max-width: 95%;
+  max-height: 90vh;   /* 👈 important */
+  overflow-y: auto;   /* 👈 enables scroll */
+  border-radius: 18px;
+  padding: 25px 30px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* optional: make buttons always visible feel better */
+.pt-actions {
+  position: sticky;
+  bottom: 0;
+  background: inherit;
+  padding-top: 15px;
+}
+.pt-modal-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.pt-modal-scroll::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+.pt-modal h3 {
+  margin-bottom: 15px;
+}
+
+.pt-input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.pt-input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+
+
+.pt-save {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.pt-cancel {
+  background: #eee;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.pt-modal {
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .tasks-table th,
+  .tasks-table td {
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+
+  .project-header h2 {
+    font-size: 22px;
+  }
+
+  .modal-content {
+    width: 90%;
+  }
+}
+
+
+.task-cell,
+.employee-cell {
+  position: relative;
+}
+
+/* Tooltip base */
+.tooltip-box {
+  position: absolute;
+  top: 110%;
+  left: 0;
+  background: rgba(30, 30, 30, 0.95);
+  color: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  min-width: 220px;
+  max-width: 260px;
+  white-space: normal;
+  z-index: 999;
+
+  /* animation based hide */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(5px);
+  transition: all 0.2s ease;
+}
+
+/* SHOW on hover */
+.task-cell:hover .tooltip-box,
+.employee-cell:hover .tooltip-box {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.action-menu {
+  position: relative;
+}
+
+.action-trigger {
+  list-style: none;
+  cursor: pointer;
+  font-size: 22px;
+  font-weight: bold;
+  border: none;
+  background: transparent;
+  user-select: none;
+}
+
+.action-trigger::-webkit-details-marker {
+  display: none;
+}
+
+.action-dropdown {
+  position: absolute;
+  right: 0;
+  top: 28px;
+  min-width: 180px;
+  background: var(--modal-bg);
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  z-index: 999;
+  overflow: hidden;
+}
+
+.action-dropdown button {
+  width: 100%;
+  border: none;
+  background: transparent;
+  padding: 10px 14px;
+  text-align: left;
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--modal-text);
+}
+
+.action-dropdown button:hover {
+  background: rgba(0,0,0,0.06);
+}
+.tasks-table th select {
+  font-size: 12px;
+  padding: 4px;
+  margin-top: 4px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+.project-info-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 10px 0;
+  font-size: 14px;
+}
+
+.project-info-row span {
+  white-space: nowrap;
+}
+.pt-save:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.due-date-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.due-date {
+    font-size: 14px;
+    font-weight: 600;
+    color: #222;
+}
+
+.completed-date {
+    font-size: 12px;
+    color: #28a745;
+    font-weight: 500;
+}
+
+.delay-badge {
+    display: inline-block;
+    width: fit-content;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.on-time {
+    background: #d4edda;
+    color: #155724;
+}
+
+.slight-delay {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.late {
+    background: #f8d7da;
+    color: #721c24;
+}
+.action-dropdown button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: #ddd;
+  color: #777;
+}

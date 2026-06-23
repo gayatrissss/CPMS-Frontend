@@ -1,0 +1,107 @@
+.department-details-container {
+  padding: 20px;
+  background-color: #f9fafb;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.department-details-container h2 {
+  margin-bottom: 20px;
+  color: #1e40af;
+}
+
+.department-dropdown {
+  margin-bottom: 20px;
+}
+
+.department-dropdown select {
+  padding: 8px 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  outline: none;
+  cursor: pointer;
+}
+
+.department-info {
+  margin-bottom: 20px;
+  background-color: #ffffff;
+  padding: 15px 20px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.department-info p {
+  margin: 6px 0;
+  font-size: 16px;
+}
+
+.tasks-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+}
+
+.tasks-table th,
+.tasks-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.tasks-table th {
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+
+.tasks-table tr:last-child td {
+  border-bottom: none;
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-weight: bold;
+  text-align: center;
+  color: #ffffff;
+}
+
+.status.pending {
+  background-color: #f97316; /* orange */
+}
+
+.status.active {
+  background-color: #0284c7; /* blue */
+}
+
+.status.completed {
+  background-color: #22c55e; /* green */
+}
+
+.status.inactive {
+  background-color: #94a3b8; /* gray */
+}
+
+.tasks-table td .status {
+  display: inline-block;
+  min-width: 70px;
+}
+
+@media (max-width: 768px) {
+  .department-details-container {
+    padding: 15px;
+  }
+
+  .department-dropdown select {
+    width: 100%;
+  }
+
+  .tasks-table th,
+  .tasks-table td {
+    padding: 10px;
+  }
+}

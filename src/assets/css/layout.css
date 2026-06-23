@@ -1,0 +1,74 @@
+
+/* RESET SAFE */
+* {
+  box-sizing: border-box;
+}
+
+/* App container */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f5f6f8;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 230px;
+  background-color: #0d6efd; /* Zoho blue */
+  color: white;
+  padding: 20px 0;
+}
+
+/* Logo */
+.sidebar-logo {
+  font-size: 20px;
+  font-weight: bold;
+  padding: 0 20px 20px;
+}
+
+/* Menu */
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-menu li {
+  padding: 12px 20px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.sidebar-menu li:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Active menu */
+.sidebar-menu .active {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Main section */
+.main-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Topbar */
+.topbar {
+  height: 55px;
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+  padding: 15px 20px;
+  font-weight: 500;
+}
+
+/* Content */
+.content {
+  padding: 20px;
+}
+.main-content {
+  padding: 20px;
+  flex: 1;
+}

@@ -1,0 +1,247 @@
+.departments-page {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.dept-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.dept-form input,
+.dept-form select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.dept-form button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.dept-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dept-table th,
+.dept-table td {
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.active {
+  color: green;
+  font-weight: bold;
+}
+
+.inactive {
+  color: red;
+  font-weight: bold;
+}
+
+.edit-btn {
+  background: #f59e0b;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.no-data {
+  text-align: center;
+  padding: 15px;
+}
+.departments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.dept-search {
+  width: 240px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+  font-size: 14px;
+}
+
+.dept-search:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+/* ===============================
+   DEPARTMENTS PAGE – MOBILE SUPPORT
+   (ADD ONLY, NO CHANGES ABOVE)
+================================ */
+
+/* ---------- Tablet ---------- */
+@media (max-width: 1024px) {
+  .dept-form {
+    flex-wrap: wrap;
+  }
+
+  .dept-form input,
+  .dept-form select {
+    flex: 1 1 0px;
+  }
+
+  .dept-search {
+    width: 200px;
+  }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 768px) {
+  .departments-page {
+    padding: 15px;
+  }
+
+  .departments-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .dept-search {
+    width: 100%;
+  }
+
+  .dept-form {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .dept-form input,
+  .dept-form select,
+  .dept-form button {
+    width: 100%;
+  }
+
+  /* Make table scrollable */
+  .dept-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
+/* ---------- Small Mobile ---------- */
+@media (max-width: 480px) {
+  .dept-table th,
+  .dept-table td {
+    padding: 8px;
+    font-size: 13px;
+  }
+
+  .edit-btn,
+  .delete-btn {
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+}
+/* =========================================
+   ADVANCED MOBILE – CARD LAYOUT
+========================================= */
+
+@media (max-width: 768px) {
+
+  /* Improve page spacing */
+  .departments-page {
+    padding: 16px;
+  }
+
+  .departments-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .dept-search {
+    width: 100%;
+  }
+
+  .dept-form {
+    flex-direction: column;
+  }
+
+  .dept-form input,
+  .dept-form select,
+  .dept-form button {
+    width: 100%;
+  }
+}
+
+
+/* =========================================
+   MOBILE TABLE → CARD CONVERSION
+========================================= */
+
+@media (max-width: 480px) {
+
+  .dept-table,
+  .dept-table thead,
+  .dept-table tbody,
+  .dept-table th,
+  .dept-table td,
+  .dept-table tr {
+    display: block;
+    width: 100%;
+  }
+
+  .dept-table thead {
+    display: none;
+  }
+
+  .dept-table tr {
+    background: #ffffff;
+    margin-bottom: 14px;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    border: 1px solid #e5e7eb;
+  }
+
+  .dept-table td {
+    border: none;
+    padding: 6px 0;
+    font-size: 13px;
+  }
+
+  .dept-table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    display: block;
+    font-size: 12px;
+    margin-bottom: 3px;
+    color: #64748b;
+  }
+
+  .edit-btn,
+  .delete-btn {
+    width: 100%;
+    margin-top: 6px;
+  }
+
+  .no-data {
+    font-size: 14px;
+  }
+}

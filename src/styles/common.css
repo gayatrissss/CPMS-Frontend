@@ -1,0 +1,20 @@
+/* Applies to BOTH themes */
+
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+.card,
+table,
+input,
+select,
+button,
+.admin-content,
+.admin-sidebar {
+  border-radius: 10px;
+}
+
+button {
+  cursor: pointer;
+}

@@ -1,0 +1,178 @@
+/* ==================================================
+   GANTT PAGE – LUXURY DASHBOARD STYLE
+================================================== */
+
+.gantt-page {
+  width: 100%;
+  padding: 28px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f9fafb, #eef2ff);
+  animation: pageFade 0.6s ease;
+}
+
+@keyframes pageFade {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==================================================
+   FILTER BAR (GLASS DROPDOWN)
+================================================== */
+
+.gantt-filters {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.gantt-filters label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.gantt-filters select {
+  appearance: none;
+  padding: 8px 38px 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(203, 213, 225, 0.7);
+  font-size: 13px;
+  font-weight: 600;
+  background:
+    linear-gradient(135deg, #ffffff, #f1f5f9);
+  color: #1e293b;
+  cursor: pointer;
+  box-shadow:
+    0 10px 28px rgba(15, 23, 42, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  transition: all 0.25s ease;
+}
+
+.gantt-filters select:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 14px 36px rgba(15, 23, 42, 0.18);
+}
+
+.gantt-filters select:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+/* ==================================================
+   LEGEND – STATUS PILLS
+================================================== */
+
+.legend {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.legend span {
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+/* Active */
+.legend .active {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+}
+
+/* Completed */
+.legend .completed {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+/* Pending */
+.legend .on-hold {
+  background: linear-gradient(135deg, #fb923c, #f97316);
+}
+
+/* ==================================================
+   GANTT CONTAINER – GLASS CARD
+================================================== */
+
+.gantt-wrapper {
+  width: 100%;
+  height: calc(100vh - 230px);
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(18px);
+  border-radius: 18px;
+  padding: 14px;
+  overflow: auto;
+  box-shadow:
+    0 30px 90px rgba(15, 23, 42, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+
+}
+
+/* ==================================================
+   GANTT BARS – SVG SAFE STYLING
+================================================== */
+
+.bar-wrapper .bar {
+  rx: 8px;
+  ry: 8px;
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.2));
+}
+
+/* ACTIVE */
+.bar-wrapper.active .bar {
+  fill: #bfdbfe !important;
+}
+
+.bar-wrapper.active .bar-progress {
+  fill: #2563eb !important;
+}
+
+/* COMPLETED */
+.bar-wrapper.completed .bar {
+  fill: #bbf7d0 !important;
+}
+
+.bar-wrapper.completed .bar-progress {
+  fill: #16a34a !important;
+}
+
+/* PENDING */
+.bar-wrapper.on_hold .bar {
+  fill: #fed7aa !important;
+}
+
+.bar-wrapper.on_hold .bar-progress {
+  fill: #ea580c !important;
+}
+
+/* ==================================================
+   EMPTY STATE
+================================================== */
+
+.no-projects,
+.no-data {
+  text-align: center;
+  padding: 70px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #64748b;
+}
+.bar-wrapper {
+  transition: all 0.2s ease;
+}
+
+.bar-wrapper:hover {
+  transform: scale(1.04);
+  cursor: pointer;
+}

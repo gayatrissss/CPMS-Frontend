@@ -1,0 +1,70 @@
+/* DEFAULT (LIGHT) */
+body {
+  background-color: #e9fdfc;
+  color: #000;
+}
+
+/* DARK MODE */
+body.dark {
+  background-color: #0f172a; /* FULL PAGE DARK */
+  color: #e5e7eb;
+}
+
+/* CARDS / CONTAINERS */
+body.dark .card,
+body.dark .login-card,
+body.dark .admin-content,
+body.dark .employees-page,
+body.dark .managers-page,
+body.dark .departments-page {
+  background-color: #020617;
+  color: #e5e7eb;
+}
+
+/* INPUTS */
+body.dark input,
+body.dark select,
+body.dark textarea {
+  background-color: #020617;
+  color: #e5e7eb;
+  border: 1px solid #334155;
+}
+
+/* TABLES */
+body.dark table {
+  background-color: #020617;
+  color: #e5e7eb;
+}
+
+body.dark th {
+  background-color: #020617;
+  color: #f8fafc;
+}
+
+body.dark td {
+  border-color: #334155;
+}
+
+/* BUTTONS */
+body.dark .btn-light {
+  background-color: #020617;
+  color: #e5e7eb;
+}
+.login-page {
+  min-height: 100vh;
+  background-color: inherit;
+}
+body.light {
+  background-color: #f4f6f8;
+  color: #111;
+}
+
+body.dark {
+  background-color: #0b1220;
+  color: #e5e7eb;
+}
+
+/* FORCE ALL SECTIONS TO FOLLOW BODY */
+body.dark * {
+  background-color: transparent;
+}

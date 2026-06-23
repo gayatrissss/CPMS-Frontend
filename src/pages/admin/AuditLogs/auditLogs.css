@@ -1,0 +1,134 @@
+:root {
+  --bg-page: #f8fafc;
+  --bg-table: #ffffff;
+  --text-primary: #111827;
+  --text-secondary: #374151;
+  --accent: #0284c7;
+  --table-header: #f3f4f6;
+  --table-border: #e5e7eb;
+  --table-hover: #f1f5f9;
+  --shadow-color: rgba(0,0,0,0.05);
+
+  --status-success-bg: #dcfce7;
+  --status-success-text: #166534;
+  --status-failed-bg: #fee2e2;
+  --status-failed-text: #991b1b;
+  --status-info-bg: #e0f2fe;
+  --status-info-text: #0369a1;
+
+  --btn-primary-bg: #0284c7;
+  --btn-primary-text: #fff;
+  --btn-disabled-bg: #94a3b8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #1f2937;
+    --bg-table: #111827;
+    --text-primary: #f9fafb;
+    --text-secondary: #d1d5db;
+    --accent: #3b82f6;
+    --table-header: #1f2937;
+    --table-border: #374151;
+    --table-hover: #374151;
+    --shadow-color: rgba(0,0,0,0.5);
+
+    --status-success-bg: #166534;
+    --status-success-text: #d1fae5;
+    --status-failed-bg: #991b1b;
+    --status-failed-text: #fee2e2;
+    --status-info-bg: #0369a1;
+    --status-info-text: #e0f2fe;
+
+    --btn-primary-bg: #3b82f6;
+    --btn-primary-text: #ffffff;
+    --btn-disabled-bg: #64748b;
+  }
+}
+
+.audit-container {
+  padding: 20px 30px;
+  background-color: var(--bg-page);
+  min-height: 100vh;
+  color: var(--text-primary);
+}
+
+.audit-container h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: var(--text-primary);
+}
+
+.audit-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--bg-table);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px var(--shadow-color);
+}
+
+.audit-table th,
+.audit-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid var(--table-border);
+  font-size: 15px;
+  color: var(--text-secondary);
+}
+
+.audit-table th {
+  background-color: var(--table-header);
+  font-weight: 600;
+}
+
+.audit-table tbody tr:hover {
+  background-color: var(--table-hover);
+}
+
+.status {
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+  display: inline-block;
+}
+
+.status.success {
+  background-color: var(--status-success-bg);
+  color: var(--status-success-text);
+}
+
+.status.failed {
+  background-color: var(--status-failed-bg);
+  color: var(--status-failed-text);
+}
+
+.status.info {
+  background-color: var(--status-info-bg);
+  color: var(--status-info-text);
+}
+
+.pagination {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.pagination button {
+  padding: 6px 14px;
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.pagination button:disabled {
+  background-color: var(--btn-disabled-bg);
+  cursor: not-allowed;
+}

@@ -1,0 +1,231 @@
+/* ================================
+   GLOBAL BACKGROUND
+================================ */
+.manager-profile-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:
+    radial-gradient(circle at top left, #6366f1, transparent 60%),
+    radial-gradient(circle at bottom right, #22d3ee, transparent 55%),
+    linear-gradient(120deg, #0f172a, #020617);
+  perspective: 1200px;
+  overflow: hidden;
+}
+
+/* ================================
+   3D PROFILE CARD
+================================ */
+.manager-profile-page .profile-card {
+  width: 420px;
+  padding: 34px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(18px);
+  border-radius: 22px;
+  transform-style: preserve-3d;
+  box-shadow:
+    0 25px 60px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  animation: floatCard 6s ease-in-out infinite;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  color: #f8fafc;
+}
+
+.manager-profile-page .profile-card:hover {
+  transform: rotateX(6deg) rotateY(-6deg) translateY(-8px);
+  box-shadow:
+    0 40px 80px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+/* FLOAT */
+@keyframes floatCard {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+/* ================================
+   TITLE
+================================ */
+.manager-profile-page h2 {
+  text-align: center;
+  font-size: 24px;
+  letter-spacing: 1px;
+  margin-bottom: 26px;
+  color: #e0e7ff;
+  text-shadow: 0 4px 20px rgba(99, 102, 241, 0.6);
+}
+
+/* ================================
+   AVATAR
+================================ */
+.manager-profile-page .profile-avatar {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: #020617;
+  box-shadow:
+    inset 4px 4px 8px rgba(0, 0, 0, 0.7),
+    inset -3px -3px 6px rgba(255, 255, 255, 0.08),
+    0 10px 25px rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a5b4fc;
+  font-size: 36px;
+  font-weight: 600;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+.manager-profile-page .profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.manager-profile-page .avatar-initials {
+  font-size: 36px;
+  font-weight: 600;
+  color: #a5b4fc;
+}
+
+.manager-profile-page .profile-avatar.editable {
+  cursor: pointer;
+}
+
+.manager-profile-page .avatar-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: 0.25s;
+}
+
+.manager-profile-page .profile-avatar.editable:hover .avatar-overlay {
+  opacity: 1;
+}
+
+/* ================================
+   FIELDS
+================================ */
+.manager-profile-page .profile-field {
+  margin-bottom: 16px;
+}
+
+.manager-profile-page label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  color: white;
+}
+
+/* ================================
+   INPUTS (NEUMORPHIC)
+================================ */
+.manager-profile-page input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #f8fafc;
+  background: linear-gradient(145deg, #020617, #020617);
+  box-shadow:
+    inset 4px 4px 8px rgba(0, 0, 0, 0.7),
+    inset -3px -3px 6px rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+}
+
+.manager-profile-page input::placeholder {
+  color: #94a3b8;
+}
+
+.manager-profile-page input:focus {
+  box-shadow:
+    0 0 0 2px rgba(99, 102, 241, 0.8),
+    inset 4px 4px 8px rgba(0, 0, 0, 0.7);
+}
+
+/* READONLY */
+.manager-profile-page .readonly-input {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* ================================
+   BUTTONS
+================================ */
+.manager-profile-page button {
+  width: 100%;
+  padding: 12px 0;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  margin-top: 12px;
+  transition: all 0.35s ease;
+}
+
+/* SAVE / UPDATE */
+.manager-profile-page .save-btn {
+  background: linear-gradient(145deg, #6366f1, #4338ca);
+  color: #fff;
+  box-shadow:
+    0 12px 30px rgba(99, 102, 241, 0.55),
+    inset -2px -2px 6px rgba(255, 255, 255, 0.2);
+}
+
+.manager-profile-page .save-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow:
+    0 18px 40px rgba(99, 102, 241, 0.7),
+    inset -2px -2px 8px rgba(255, 255, 255, 0.25);
+}
+
+/* CANCEL */
+.manager-profile-page .cancel-btn {
+  background: linear-gradient(145deg, #334155, #1e293b);
+  color: #e5e7eb;
+  box-shadow:
+    4px 4px 12px rgba(0, 0, 0, 0.6),
+    inset -2px -2px 4px rgba(255, 255, 255, 0.08);
+}
+
+.manager-profile-page .cancel-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* REMOVE AVATAR */
+.manager-profile-page .remove-avatar-btn {
+  background: rgba(255, 255, 255, 0.12);
+  font-size: 13px;
+}
+
+.manager-profile-page .remove-avatar-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* ================================
+   MOBILE
+================================ */
+@media (max-width: 480px) {
+  .manager-profile-page .profile-card {
+    width: 90%;
+    padding: 26px;
+  }
+}
